@@ -1,20 +1,20 @@
 {
-  "name": "molad",
-  "package": "molad",
-  "version": "1.0.0",
-  "title": "مكتبة molad — مكتبة molad للغة APL للغة APL",
-  "description": "مكتبة molad للغة APL. كلمات عربية للغة APL تلف حزمة molad.",
-  "entry": "molad_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "molad"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "molad"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-molad"
+ "name": "molad",
+ "package": "molad",
+ "version": "1.0.0",
+ "title": "مكتبة molad للغة APL",
+ "description": "مكتبة molad للغة APL. كلمات عربية للغة APL تلف حزمة molad.",
+ "entry": "molad_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "molad"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "molad"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-molad"
 }
