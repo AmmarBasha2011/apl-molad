@@ -3,7 +3,7 @@
  "package": "molad",
  "version": "1.0.0",
  "title": "مكتبة molad للغة APL",
- "description": "مكتبة molad للغة APL. كلمات عربية للغة APL تلف حزمة molad.",
+ "description": "حساب المواليد في التقويم العبري بأسماء عربية: رؤوس الشهور وتفاصيلها.",
  "entry": "molad_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
